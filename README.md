@@ -21,7 +21,7 @@ it came out.*
 > detail in an interview.
 
 More detail: [the display story](docs/display.md) ·
-[bring-up and debugging](docs/bring-up.md)
+[bring-up and debugging](docs/bring-up.md) · [photos of the board](#pictures)
 
 ## Where the project stands (December 2026)
 
@@ -219,15 +219,29 @@ isn't proven, but the likeliest one changed how I lay out connectors.
 
 ## Pictures
 
+![An assembled board, parts side up](images/board-angle.jpg)
+
+*An assembled board. JLCPCB placed every part on this side; I soldered the two
+connectors on the other side by hand.*
+
+| Bottom side: the assembled parts | Top side: the display socket |
+|---|---|
+| ![The bottom side of an assembled board](images/board-bottom.jpg) | ![The top side of an assembled board](images/board-top.jpg) |
+
+*The ESP32-S3 module sits at the antenna end, with the 5 V and 12 V converters in
+the middle. The display plugs into the socket on the top side, and the main
+cable into the connector at the other end. The silkscreen has a few words of its
+own.*
+
+### 3D views from KiCad
+
 | Bottom side, ESP32 end | Bottom side, USB end |
 |---|---|
 | ![3D view of the bottom side from the ESP32 end](images/render-esp32-end.jpg) | ![3D view of the bottom side from the USB end](images/render-usb-end.jpg) |
 
 ![3D view of the top side, where the display plugs in](images/render-top.jpg)
 
-*KiCad 3D views of the board, not photos. All assembled parts are on the bottom
-side; the display plugs into the top. Photos of the display are in
-[the display story](docs/display.md).*
+*Photos of the display are in [the display story](docs/display.md).*
 
 ## Tools and skills
 
